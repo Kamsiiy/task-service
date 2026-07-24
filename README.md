@@ -2,11 +2,11 @@
 
 A simple REST API for managing Tasks (to-do items), built with **TypeScript** on **Bun**, using `Bun.serve` (no Express).
 
-## Requirements
+# Requirements
 
-- [Bun](https://bun.sh) v1.x installed
+ [Bun](https://bun.sh) v1.x installed
 
-## Install & Run
+ Install & Run
 
 ```powershell
 bun install
@@ -76,5 +76,6 @@ curl.exe -X DELETE http://localhost:3000/tasks/1
 | 404  | task not found                 |
 
 ## Notes
-
+## Status
+Core CRUD assignment complete, tested via curl.
 - Storage is in-memory — tasks reset when the server restarts.
